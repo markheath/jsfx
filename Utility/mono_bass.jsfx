@@ -1,0 +1,46 @@
+desc:Mono Bass (Mark Heath)
+// @version 1.0
+// @changelog Initial release
+// @about Makes everything below the cutoff frequency mono, leaving the mid channel untouched.
+//author: Mark Heath
+//tags: utility stereo mid-side bass
+
+// Written with Claude.
+// Converts L/R to Mid/Side, high-passes the Side channel with a 24 dB/oct
+// (Linkwitz-Riley, two cascaded Butterworth biquads) filter, then converts back.
+// Everything below the cutoff becomes mono; the Mid channel is untouched.
+
+slider1:120<20,400,1>Mono below (Hz)
+slider2:0<0,1,1{Active,Bypass}>Mode
+
+in_pin:left input
+in_pin:right input
+out_pin:left output
+out_pin:right output
+
+@init
+x1a = x2a = y1a = y2a = 0;
+x1b = x2b = y1b = y2b = 0;
+
+@slider
+w0 = 2 * $pi * slider1 / srate;
+cw = cos(w0);
+al = sin(w0) / (2 * sqrt(0.5));
+a0 = 1 + al;
+b0 = (1 + cw) / 2 / a0;
+b1 = -(1 + cw) / a0;
+b2 = b0;
+a1 = -2 * cw / a0;
+a2 = (1 - al) / a0;
+
+@sample
+slider2 == 0 ? (
+  m = (spl0 + spl1) * 0.5;
+  s = (spl0 - spl1) * 0.5;
+  y = b0*s + b1*x1a + b2*x2a - a1*y1a - a2*y2a;
+  x2a = x1a; x1a = s; y2a = y1a; y1a = y;
+  z = b0*y + b1*x1b + b2*x2b - a1*y1b - a2*y2b;
+  x2b = x1b; x1b = y; y2b = y1b; y1b = z;
+  spl0 = m + z;
+  spl1 = m - z;
+);
