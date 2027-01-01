@@ -47,6 +47,9 @@ Note names for REAPER's MIDI editor. To use one, load it from the note names opt
 - **EZDrummer 3**: Bright Room, Main Room, Tight Room
 - **EZX**: Americana, Claustrophobic, Funkmaster, Gospel, Hip-Hop, Latin Percussion, Nashville, Number 1 Hits, Synthwave, Twisted Kit
 
-## Credits
+## License and credits
 
-The Airwindows ports are based on [code by Chris Johnson](https://github.com/airwindows/airwindows), used under the MIT license (see `Airwindows/LICENSE`).
+This repo is [MIT licensed](https://github.com/markheath/jsfx/blob/main/LICENSE), except for code by other authors:
+
+- The Airwindows ports are based on [code by Chris Johnson](https://github.com/airwindows/airwindows), also under the MIT license (see `Airwindows/LICENSE`).
+- `MIDI/cc_to_note.jsfx` is [by Tale](https://forum.cockos.com/showpost.php?p=1107148&postcount=6). It is not covered by this repo's license, and is not published in ReaPack.
