@@ -1,61 +1,95 @@
 <?xml version="1.0" encoding="utf-8"?>
-<index xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" version="1" name="Mark Heath" commit="781f63162c5b9ecd2d64dc842fa6196685fba287">
+<index xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" version="1" name="Mark Heath" commit="149d346429b626430a2506e2a159e64a65b4853e">
   <category name="Airwindows">
     <reapack name="airwindows-baxandall.jsfx" desc="Airwindows Baxandall (Mark Heath)" type="effect">
+      <metadata>
+        <link rel="website">https://www.airwindows.com/baxandall/</link>
+      </metadata>
       <version name="0.1" author="Mark Heath" time="2023-10-05T00:00:00+01:00">
         <changelog>fixed incorrect name</changelog>
         <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/airwindows-baxandall.jsfx</source>
       </version>
+      <version name="0.2" author="Mark Heath" time="2027-01-01T20:09:54Z">
+        <changelog><![CDATA[fixed incorrect name]]></changelog>
+        <source>https://github.com/markheath/jsfx/raw/7dc0bde8cd45500f3de844f534d4b5d36803c520/Airwindows/airwindows-baxandall.jsfx</source>
+      </version>
     </reapack>
     <reapack name="airwindows-brightambience3.jsfx" desc="Airwindows Bright Ambience 3 (Mark Heath)" type="effect">
+      <metadata>
+        <link rel="website">https://www.airwindows.com/brightambience3/</link>
+      </metadata>
       <version name="0.2" author="Mark Heath" time="2022-05-06T00:00:00+01:00">
         <changelog>improved bit shifting for random number</changelog>
         <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/airwindows-brightambience3.jsfx</source>
       </version>
     </reapack>
     <reapack name="airwindows-console7.jsfx" desc="Airwindows Console7 (Mark Heath)" type="effect">
+      <metadata>
+        <link rel="website">https://www.airwindows.com/console7/</link>
+      </metadata>
       <version name="0.1" author="Mark Heath" time="2022-05-02T00:00:00+01:00">
         <changelog>initial port from GitHub commit 558b93e</changelog>
         <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/airwindows-console7.jsfx</source>
       </version>
     </reapack>
     <reapack name="airwindows-galactic.jsfx" desc="Airwindows Galactic (Mark Heath)" type="effect">
+      <metadata>
+        <link rel="website">https://www.airwindows.com/galactic/</link>
+      </metadata>
       <version name="0.1" author="Mark Heath" time="2022-05-02T00:00:00+01:00">
         <changelog>initial port from GitHub commit 558b93e</changelog>
         <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/airwindows-galactic.jsfx</source>
       </version>
     </reapack>
     <reapack name="airwindows-nc-17.jsfx" desc="Airwindows NC-17 (Mark Heath)" type="effect">
+      <metadata>
+        <link rel="website">https://www.airwindows.com/nc-17/</link>
+      </metadata>
       <version name="0.2" author="Mark Heath" time="2022-05-06T00:00:00+01:00">
         <changelog>improved bit shifting for random number</changelog>
         <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/airwindows-nc-17.jsfx</source>
       </version>
     </reapack>
     <reapack name="airwindows-purest-air.jsfx" desc="Airwindows PurestAir (Mark Heath)" type="effect">
+      <metadata>
+        <link rel="website">https://www.airwindows.com/purestair/</link>
+      </metadata>
       <version name="0.1" author="Mark Heath" time="2022-05-02T00:00:00+01:00">
         <changelog>initial port from GitHub commit 558b93e</changelog>
         <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/airwindows-purest-air.jsfx</source>
       </version>
     </reapack>
     <reapack name="airwindows-purest-gain.jsfx" desc="Airwindows PurestGain (Mark Heath)" type="effect">
+      <metadata>
+        <link rel="website">https://www.airwindows.com/purestgain/</link>
+      </metadata>
       <version name="0.1" author="Mark Heath" time="2022-05-02T00:00:00+01:00">
         <changelog>initial port from GitHub commit 558b93e</changelog>
         <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/airwindows-purest-gain.jsfx</source>
       </version>
     </reapack>
     <reapack name="airwindows-tape-delay2.jsfx" desc="Airwindows Tape Delay 2 (Mark Heath)" type="effect">
+      <metadata>
+        <link rel="website">https://www.airwindows.com/tapedelay2/</link>
+      </metadata>
       <version name="0.1" author="Mark Heath" time="2022-05-12T00:00:00+01:00">
         <changelog>initial port from GitHub commit 558b93e</changelog>
         <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/airwindows-tape-delay2.jsfx</source>
       </version>
     </reapack>
     <reapack name="airwindows-totape6.jsfx" desc="Airwindows ToTape6 (Mark Heath)" type="effect">
+      <metadata>
+        <link rel="website">https://www.airwindows.com/totape6/</link>
+      </metadata>
       <version name="0.3" author="Mark Heath" time="2022-05-06T00:00:00+01:00">
         <changelog>improved bit shifting for random number</changelog>
         <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/airwindows-totape6.jsfx</source>
       </version>
     </reapack>
     <reapack name="airwindows-verbity.jsfx" desc="Airwindows Verbity (Mark Heath)" type="effect">
+      <metadata>
+        <link rel="website">https://www.airwindows.com/verbity/</link>
+      </metadata>
       <version name="0.3" author="Mark Heath" time="2022-05-07T00:00:00+01:00">
         <changelog>correct init code order</changelog>
         <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/airwindows-verbity.jsfx</source>
@@ -144,12 +178,120 @@
       </version>
     </reapack>
   </category>
+  <category name="MIDI">
+    <reapack name="midi_channel_filter.jsfx" type="effect" desc="MIDI Channel Filter (Mark Heath)">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 Removes all MIDI notes that are not on the channel to keep.\par}
+}
+]]></description>
+      </metadata>
+      <version name="1.0" author="Mark Heath" time="2027-01-01T20:09:54Z">
+        <changelog><![CDATA[Initial release]]></changelog>
+        <source>https://github.com/markheath/jsfx/raw/7dc0bde8cd45500f3de844f534d4b5d36803c520/MIDI/midi_channel_filter.jsfx</source>
+      </version>
+    </reapack>
+  </category>
   <category name="Scripts">
     <reapack name="mark-heath_auto-riser.lua" desc="Auto-riser (Mark Heath)" type="script">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 Turns the selected item into a reversed reverb riser. Requires ValhallaSupermassive with a preset named "Synth Cloud".\par}
+}
+]]></description>
+      </metadata>
       <version name="0.01" author="Mark Heath" time="2023-02-10T00:00:00+01:00">
         <changelog>initial version (beta)</changelog>
         <source main="main">https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/scripts/mark-heath%20auto-riser.lua</source>
       </version>
+      <version name="0.02" author="Mark Heath" time="2027-01-01T20:34:54Z">
+        <changelog><![CDATA[Show the correct error message, and stop if the preset cannot be loaded]]></changelog>
+        <source main="main">https://github.com/markheath/jsfx/raw/714b255f159acffdbf92df3026ac2a26308ab552/Scripts/mark-heath_auto-riser.lua</source>
+      </version>
     </reapack>
   </category>
+  <category name="Utility">
+    <reapack name="mono_bass.jsfx" type="effect" desc="Mono Bass (Mark Heath)">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 Makes everything below the cutoff frequency mono, leaving the mid channel untouched.\par}
+}
+]]></description>
+      </metadata>
+      <version name="1.0" author="Mark Heath" time="2027-01-01T20:09:54Z">
+        <changelog><![CDATA[Initial release]]></changelog>
+        <source>https://github.com/markheath/jsfx/raw/ed7781ed052da0941ed6332f49919f502d60b235/Utility/mono_bass.jsfx</source>
+      </version>
+    </reapack>
+  </category>
+  <metadata>
+    <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel0 \b \fs36 Mark Heath's REAPER effects and scripts\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 My customizations for {\field{\*\fldinst{HYPERLINK "https://www.reaper.fm/"}}{\fldrslt{\ul
+REAPER
+}}}
+: ports of some Airwindows plugins, MIDI and utility effects, scripts, and MIDI note names for EZDrummer.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Installing\par}
+{\pard \ql \f0 \sa180 \li360 \fi-360 1.\tx360\tab Install {\field{\*\fldinst{HYPERLINK "https://reapack.com/"}}{\fldrslt{\ul
+ReaPack
+}}}
+.\par}
+{\pard \ql \f0 \sa180 \li360 \fi-360 2.\tx360\tab In REAPER, choose {\b Extensions > ReaPack > Import repositories} and paste in this URL:\par}
+{\pard \ql \f0 \sa180 \li360 \fi0 {\f1 https://raw.githubusercontent.com/markheath/jsfx/main/index.xml}\par}
+{\pard \ql \f0 \sa180 \li360 \fi-360 3.\tx360\tab Choose {\b Extensions > ReaPack > Browse packages} and search for "Mark Heath".\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Airwindows ports\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 JSFX ports of plugins by {\field{\*\fldinst{HYPERLINK "https://www.airwindows.com/"}}{\fldrslt{\ul
+Airwindows
+}}}
+.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\b Baxandall}: EQ\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\b Bright Ambience 3}: reverb\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\b Console7}: saturation\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\b Galactic}: reverb\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\b NC-17}: loudness\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\b PurestAir}: EQ\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\b PurestGain}: gain\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\b Tape Delay 2}: delay\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\b ToTape6}: tape\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\b Verbity}: reverb\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 MIDI effects\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\b MIDI Channel Filter}: removes all MIDI notes that are not on the chosen channel\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Utility effects\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\b Mono Bass}: makes everything below a cutoff frequency mono\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Scripts\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\b Auto-riser} (beta): turns the selected item into a reversed reverb riser. It needs Valhalla Supermassive, with a preset named "Synth Cloud".\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 EZDrummer MIDI note maps\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Note names for REAPER's MIDI editor. To use one, load it from the note names options in the MIDI editor's {\b File} menu.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\b EZDrummer}: Pop Rock\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\b EZDrummer 2}: Modern, Vintage\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\b EZDrummer 3}: Bright Room, Main Room, Tight Room\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\b EZX}: Americana, Claustrophobic, Funkmaster, Gospel, Hip-Hop, Latin Percussion, Nashville, Number 1 Hits, Synthwave, Twisted Kit\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 License and credits\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 This repo is {\field{\*\fldinst{HYPERLINK "https://github.com/markheath/jsfx/blob/main/LICENSE"}}{\fldrslt{\ul
+MIT licensed
+}}}
+, except for code by other authors:\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab The Airwindows ports are based on {\field{\*\fldinst{HYPERLINK "https://github.com/airwindows/airwindows"}}{\fldrslt{\ul
+code by Chris Johnson
+}}}
+, also under the MIT license (see {\f1 Airwindows/LICENSE}).\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\f1 MIDI/cc_to_note.jsfx} is {\field{\*\fldinst{HYPERLINK "https://forum.cockos.com/showpost.php?p=1107148&postcount=6"}}{\fldrslt{\ul
+by Tale
+}}}
+. It is not covered by this repo's license, and is not published in ReaPack.\sa180\par}
+}
+]]></description>
+  </metadata>
 </index>
