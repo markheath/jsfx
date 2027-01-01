@@ -1,170 +1,154 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<index xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" version="1" name="Mark Heath">
+<?xml version="1.0" encoding="utf-8"?>
+<index xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" version="1" name="Mark Heath" commit="781f63162c5b9ecd2d64dc842fa6196685fba287">
   <category name="Airwindows">
-    <reapack name="Airwindows Baxandall" type="effect">
+    <reapack name="airwindows-baxandall.jsfx" desc="Airwindows Baxandall (Mark Heath)" type="effect">
       <version name="0.1" author="Mark Heath" time="2023-10-05T00:00:00+01:00">
         <changelog>fixed incorrect name</changelog>
-        <source file="airwindows-baxandall.jsfx">https://raw.githubusercontent.com/markheath/jsfx/main/airwindows-baxandall.jsfx</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/airwindows-baxandall.jsfx</source>
       </version>
     </reapack>
-    <reapack name="Airwindows Bright Ambience 3" type="effect">
+    <reapack name="airwindows-brightambience3.jsfx" desc="Airwindows Bright Ambience 3 (Mark Heath)" type="effect">
       <version name="0.2" author="Mark Heath" time="2022-05-06T00:00:00+01:00">
         <changelog>improved bit shifting for random number</changelog>
-        <source file="airwindows-brightambience3.jsfx">https://raw.githubusercontent.com/markheath/jsfx/main/airwindows-brightambience3.jsfx</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/airwindows-brightambience3.jsfx</source>
       </version>
     </reapack>
-    <reapack name="Airwindows Console7" type="effect">
+    <reapack name="airwindows-console7.jsfx" desc="Airwindows Console7 (Mark Heath)" type="effect">
       <version name="0.1" author="Mark Heath" time="2022-05-02T00:00:00+01:00">
         <changelog>initial port from GitHub commit 558b93e</changelog>
-        <source file="airwindows-console7.jsfx">https://raw.githubusercontent.com/markheath/jsfx/main/airwindows-console7.jsfx</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/airwindows-console7.jsfx</source>
       </version>
     </reapack>
-    <reapack name="Airwindows Galactic" type="effect">
+    <reapack name="airwindows-galactic.jsfx" desc="Airwindows Galactic (Mark Heath)" type="effect">
       <version name="0.1" author="Mark Heath" time="2022-05-02T00:00:00+01:00">
         <changelog>initial port from GitHub commit 558b93e</changelog>
-        <source file="airwindows-galactic.jsfx">https://raw.githubusercontent.com/markheath/jsfx/main/airwindows-galactic.jsfx</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/airwindows-galactic.jsfx</source>
       </version>
     </reapack>
-    <reapack name="Airwindows NC-17" type="effect">
+    <reapack name="airwindows-nc-17.jsfx" desc="Airwindows NC-17 (Mark Heath)" type="effect">
       <version name="0.2" author="Mark Heath" time="2022-05-06T00:00:00+01:00">
         <changelog>improved bit shifting for random number</changelog>
-        <source file="airwindows-nc-17.jsfx">https://raw.githubusercontent.com/markheath/jsfx/main/airwindows-nc-17.jsfx</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/airwindows-nc-17.jsfx</source>
       </version>
     </reapack>
-    <reapack name="Airwindows PurestAir" type="effect">
+    <reapack name="airwindows-purest-air.jsfx" desc="Airwindows PurestAir (Mark Heath)" type="effect">
       <version name="0.1" author="Mark Heath" time="2022-05-02T00:00:00+01:00">
         <changelog>initial port from GitHub commit 558b93e</changelog>
-        <source file="airwindows-purest-air.jsfx">https://raw.githubusercontent.com/markheath/jsfx/main/airwindows-purest-air.jsfx</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/airwindows-purest-air.jsfx</source>
       </version>
     </reapack>
-    <reapack name="Airwindows PurestGain" type="effect">
+    <reapack name="airwindows-purest-gain.jsfx" desc="Airwindows PurestGain (Mark Heath)" type="effect">
       <version name="0.1" author="Mark Heath" time="2022-05-02T00:00:00+01:00">
         <changelog>initial port from GitHub commit 558b93e</changelog>
-        <source file="airwindows-purest-gain.jsfx">https://raw.githubusercontent.com/markheath/jsfx/main/airwindows-purest-gain.jsfx</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/airwindows-purest-gain.jsfx</source>
       </version>
     </reapack>
-    <reapack name="Airwindows Tape Delay 2" type="effect">
+    <reapack name="airwindows-tape-delay2.jsfx" desc="Airwindows Tape Delay 2 (Mark Heath)" type="effect">
       <version name="0.1" author="Mark Heath" time="2022-05-12T00:00:00+01:00">
         <changelog>initial port from GitHub commit 558b93e</changelog>
-        <source file="airwindows-tape-delay2.jsfx">https://raw.githubusercontent.com/markheath/jsfx/main/airwindows-tape-delay2.jsfx</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/airwindows-tape-delay2.jsfx</source>
       </version>
     </reapack>
-    <reapack name="Airwindows ToTape6" type="effect">
+    <reapack name="airwindows-totape6.jsfx" desc="Airwindows ToTape6 (Mark Heath)" type="effect">
       <version name="0.3" author="Mark Heath" time="2022-05-06T00:00:00+01:00">
         <changelog>improved bit shifting for random number</changelog>
-        <source file="airwindows-totape6.jsfx">https://raw.githubusercontent.com/markheath/jsfx/main/airwindows-totape6.jsfx</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/airwindows-totape6.jsfx</source>
       </version>
     </reapack>
-    <reapack name="Airwindows Verbity" type="effect">
+    <reapack name="airwindows-verbity.jsfx" desc="Airwindows Verbity (Mark Heath)" type="effect">
       <version name="0.3" author="Mark Heath" time="2022-05-07T00:00:00+01:00">
         <changelog>correct init code order</changelog>
-        <source file="airwindows-verbity.jsfx">https://raw.githubusercontent.com/markheath/jsfx/main/airwindows-verbity.jsfx</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/airwindows-verbity.jsfx</source>
       </version>
     </reapack>
   </category>
   <category name="EZDrummer MIDI Note Maps">
-    <reapack name="EZD Pop Rock" type="midinotenames">
+    <reapack name="EZD Pop Rock.txt" desc="EZD Pop Rock" type="midinotenames">
       <version name="0.1" author="Mark Heath" time="2022-05-07T00:00:00+01:00">
-        <changelog />
-        <source file="EZD Pop Rock.txt">https://raw.githubusercontent.com/markheath/jsfx/main/note-names/EZD%20Pop%20Rock.txt</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/note-names/EZD%20Pop%20Rock.txt</source>
       </version>
     </reapack>
-    <reapack name="EZD2 Modern" type="midinotenames">
+    <reapack name="EZD2 Modern.txt" desc="EZD2 Modern" type="midinotenames">
       <version name="0.1" author="Mark Heath" time="2022-05-07T00:00:00+01:00">
-        <changelog />
-        <source file="EZD2 Modern.txt">https://raw.githubusercontent.com/markheath/jsfx/main/note-names/EZD2%20Modern.txt</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/note-names/EZD2%20Modern.txt</source>
       </version>
     </reapack>
-    <reapack name="EZD2 Vintage" type="midinotenames">
+    <reapack name="EZD2 Vintage.txt" desc="EZD2 Vintage" type="midinotenames">
       <version name="0.1" author="Mark Heath" time="2022-05-07T00:00:00+01:00">
-        <changelog />
-        <source file="EZD2 Vintage.txt">https://raw.githubusercontent.com/markheath/jsfx/main/note-names/EZD2%20Vintage.txt</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/note-names/EZD2%20Vintage.txt</source>
       </version>
     </reapack>
-    <reapack name="EZD3 Bright Room" type="midinotenames">
+    <reapack name="EZD3 Bright Room.txt" desc="EZD3 Bright Room" type="midinotenames">
       <version name="0.1" author="Mark Heath" time="2022-05-07T00:00:00+01:00">
-        <changelog />
-        <source file="EZD3 Bright Room.txt">https://raw.githubusercontent.com/markheath/jsfx/main/note-names/EZD3%20Bright%20Room.txt</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/note-names/EZD3%20Bright%20Room.txt</source>
       </version>
     </reapack>
-    <reapack name="EZD3 Main Room" type="midinotenames">
+    <reapack name="EZD3 Main Room.txt" desc="EZD3 Main Room" type="midinotenames">
       <version name="0.1" author="Mark Heath" time="2022-05-07T00:00:00+01:00">
-        <changelog />
-        <source file="EZD3 Main Room.txt">https://raw.githubusercontent.com/markheath/jsfx/main/note-names/EZD3%20Main%20Room.txt</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/note-names/EZD3%20Main%20Room.txt</source>
       </version>
     </reapack>
-    <reapack name="EZD3 Tight Room" type="midinotenames">
+    <reapack name="EZD3 Tight Room.txt" desc="EZD3 Tight Room" type="midinotenames">
       <version name="0.1" author="Mark Heath" time="2022-05-07T00:00:00+01:00">
-        <changelog />
-        <source file="EZD3 Tight Room.txt">https://raw.githubusercontent.com/markheath/jsfx/main/note-names/EZD3%20Tight%20Room.txt</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/note-names/EZD3%20Tight%20Room.txt</source>
       </version>
     </reapack>
-    <reapack name="EZX Americana" type="midinotenames">
+    <reapack name="EZX Americana.txt" desc="EZX Americana" type="midinotenames">
       <version name="0.1" author="Mark Heath" time="2022-05-07T00:00:00+01:00">
-        <changelog />
-        <source file="EZX Americana.txt">https://raw.githubusercontent.com/markheath/jsfx/main/note-names/EZX%20Americana.txt</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/note-names/EZX%20Americana.txt</source>
       </version>
     </reapack>
-    <reapack name="EZX Claustrophobic" type="midinotenames">
+    <reapack name="EZX Claustrophobic.txt" desc="EZX Claustrophobic" type="midinotenames">
       <version name="0.1" author="Mark Heath" time="2022-05-07T00:00:00+01:00">
-        <changelog />
-        <source file="EZX Claustrophobic.txt">https://raw.githubusercontent.com/markheath/jsfx/main/note-names/EZX%20Claustrophobic.txt</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/note-names/EZX%20Claustrophobic.txt</source>
       </version>
     </reapack>
-    <reapack name="EZX Funkmaster" type="midinotenames">
+    <reapack name="EZX Funkmaster.txt" desc="EZX Funkmaster" type="midinotenames">
       <version name="0.1" author="Mark Heath" time="2022-05-07T00:00:00+01:00">
-        <changelog />
-        <source file="EZX Funkmaster.txt">https://raw.githubusercontent.com/markheath/jsfx/main/note-names/EZX%20Funkmaster.txt</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/note-names/EZX%20Funkmaster.txt</source>
       </version>
     </reapack>
-    <reapack name="EZX Gospel" type="midinotenames">
+    <reapack name="EZX Gospel.txt" desc="EZX Gospel" type="midinotenames">
       <version name="0.1" author="Mark Heath" time="2023-12-12T00:00:00+01:00">
-        <changelog />
-        <source file="EZX Gospel.txt">https://raw.githubusercontent.com/markheath/jsfx/main/note-names/EZX%20Gospel.txt</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/note-names/EZX%20Gospel.txt</source>
       </version>
     </reapack>
-    <reapack name="EZX Hip-Hop" type="midinotenames">
+    <reapack name="EZX Hip-Hop.txt" desc="EZX Hip-Hop" type="midinotenames">
       <version name="0.1" author="Mark Heath" time="2022-05-07T00:00:00+01:00">
-        <changelog />
-        <source file="EZX Hip-Hop.txt">https://raw.githubusercontent.com/markheath/jsfx/main/note-names/EZX%20Hip-Hop.txt</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/note-names/EZX%20Hip-Hop.txt</source>
       </version>
     </reapack>
-    <reapack name="EZX Latin Percussion" type="midinotenames">
+    <reapack name="EZX Latin Percussion.txt" desc="EZX Latin Percussion" type="midinotenames">
       <version name="0.1" author="Mark Heath" time="2022-05-07T00:00:00+01:00">
-        <changelog />
-        <source file="EZX Latin Percussion.txt">https://raw.githubusercontent.com/markheath/jsfx/main/note-names/EZX%20Latin%20Percussion.txt</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/note-names/EZX%20Latin%20Percussion.txt</source>
       </version>
     </reapack>
-    <reapack name="EZX Nashville" type="midinotenames">
+    <reapack name="EZX Nashville.txt" desc="EZX Nashville" type="midinotenames">
       <version name="0.1" author="Mark Heath" time="2022-05-07T00:00:00+01:00">
-        <changelog />
-        <source file="EZX Nashville.txt">https://raw.githubusercontent.com/markheath/jsfx/main/note-names/EZX%20Nashville.txt</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/note-names/EZX%20Nashville.txt</source>
       </version>
     </reapack>
-    <reapack name="EZX Number 1 Hits" type="midinotenames">
+    <reapack name="EZX Number 1 Hits.txt" desc="EZX Number 1 Hits" type="midinotenames">
       <version name="0.1" author="Mark Heath" time="2022-05-07T00:00:00+01:00">
-        <changelog />
-        <source file="EZX Number 1 Hits.txt">https://raw.githubusercontent.com/markheath/jsfx/main/note-names/EZX%20Number%201%20Hits.txt</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/note-names/EZX%20Number%201%20Hits.txt</source>
       </version>
     </reapack>
-    <reapack name="EZX Synthwave" type="midinotenames">
+    <reapack name="EZX Synthwave.txt" desc="EZX Synthwave" type="midinotenames">
       <version name="0.1" author="Mark Heath" time="2027-01-01T00:00:00+01:00">
-        <changelog />
-        <source file="EZX Synthwave.txt">https://raw.githubusercontent.com/markheath/jsfx/main/note-names/EZX%20Synthwave.txt</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/note-names/EZX%20Synthwave.txt</source>
       </version>
     </reapack>
-    <reapack name="EZX Twisted Kit" type="midinotenames">
+    <reapack name="EZX Twisted Kit.txt" desc="EZX Twisted Kit" type="midinotenames">
       <version name="0.2" author="Mark Heath" time="2023-10-05T00:00:00+01:00">
-        <changelog />
-        <source file="EZX Twisted Kit.txt">https://raw.githubusercontent.com/markheath/jsfx/main/note-names/EZX%20Twisted%20Kit.txt</source>
+        <source>https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/note-names/EZX%20Twisted%20Kit.txt</source>
       </version>
     </reapack>
   </category>
   <category name="Scripts">
-    <reapack name="mark-heath auto-riser" type="script">
+    <reapack name="mark-heath_auto-riser.lua" desc="Auto-riser (Mark Heath)" type="script">
       <version name="0.01" author="Mark Heath" time="2023-02-10T00:00:00+01:00">
         <changelog>initial version (beta)</changelog>
-        <source file="mark-heath auto-riser.lua" main="main">https://raw.githubusercontent.com/markheath/jsfx/main/scripts/mark-heath%20auto-riser.lua</source>
+        <source main="main">https://raw.githubusercontent.com/markheath/jsfx/781f63162c5b9ecd2d64dc842fa6196685fba287/scripts/mark-heath%20auto-riser.lua</source>
       </version>
     </reapack>
   </category>
