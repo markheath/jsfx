@@ -1,0 +1,27 @@
+desc:MIDI Channel Filter (Mark Heath)
+// @version 1.0
+// @changelog Initial release
+// @about Removes all MIDI notes that are not on the channel to keep.
+//author: Mark Heath
+//tags: MIDI processing filter
+
+slider1:1<1,16,1>MIDI Channel to keep
+
+in_pin:none
+out_pin:none
+
+@slider
+chan = (slider1|0)-1;
+
+@block
+
+while (
+  midirecv(mpos, msg1, msg23) ? (
+    inch=msg1&15;
+    cmd=msg1>>4;
+    ((cmd==15) | (chan==inch)) ? (
+        midisend(mpos, msg1, msg23);
+    );
+    1;
+  );
+);
