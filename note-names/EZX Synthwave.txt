@@ -1,0 +1,126 @@
+# v0.1 1 Jan 2027
+127	Perc 2
+126	Shaker 1
+125	Shaker 2
+124	Open Hats
+123	Closed Hats 1
+122	Closed Hats 2
+121	Open Hats
+120	Closed Hats 1
+119	Closed Hats 2
+118	FX 3
+117	FX 3
+116	FX 3
+115	FX 3
+114	FX 3
+113	FX 2
+112	FX 1
+111	FX 3
+110	FX 3
+109	FX 2
+108	FX 1
+107	FX 3
+106	FX 3
+105	FX 3
+104	FX 2
+103	FX 2
+102	FX 2
+101	FX 2
+100	FX 2
+99	FX 1
+98	FX 1
+97	FX 1
+96	FX 1
+95	FX 3
+94	FX 2
+93	FX 1
+92	FX 3
+91	FX 2
+90	FX 1
+89	FX 3
+88	FX 2
+87	FX 1
+86	FX 3
+85	FX 2
+84	FX 1
+83	FX 3
+82	FX 3
+81	FX 2
+80	FX 1
+79	FX 3
+78	FX 3
+77	FX 2
+76	FX 1
+75	FX 3
+74	FX 3
+73	FX 2
+72	FX 1
+71	Perc 2
+70	Shaker 2
+69	Shaker 1
+68	Snare 1
+67	Perc 2
+66	Claps 2
+65	Tambourine 2
+64	Closed Hats 1
+63	Closed Hats 2
+62	Closed Hats 2
+61	Closed Hats 1
+60	Open Hats
+59	Ride
+58	Shaker 2
+57	Crash
+56	Perc 1
+55	Crash
+54	Tambourine 1
+53	Ride
+52	Crash
+51	Ride
+50	Shaker 1
+49	Crash
+48	Tom 1
+47	Tom 2
+46	Open Hats
+45	Tom 2
+44	Closed Hats 2
+43	Tom 2
+42	Closed Hats 1
+41	Tom 2
+40	Snare 2
+39	Claps 1
+38	Snare 1
+37	Perc 2
+36	Kick 1
+35	Kick 2
+34	Kick 1
+33	Snare 1
+32	Crash
+31	Crash
+30	Crash
+29	Crash
+28	Crash
+27	Crash
+26	Open Hats
+25	Open Hats
+24	Open Hats
+23	Open Hats
+22	Closed Hats 1
+21	Closed Hats 2
+20	Open Hats
+19	Open Hats
+18	Open Hats
+17	Open Hats
+16	Open Hats
+15	Open Hats
+14	Open Hats
+13	Open Hats
+12	Open Hats
+11	Closed Hats 1
+10	Closed Hats 2
+9	Open Hats
+8	Open Hats
+7	Open Hats
+6	Snare 1
+3	Tambourine
+2	Shaker
+1	One Shot

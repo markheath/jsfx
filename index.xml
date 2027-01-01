@@ -147,6 +147,12 @@
         <source file="EZX Number 1 Hits.txt">https://raw.githubusercontent.com/markheath/jsfx/main/note-names/EZX%20Number%201%20Hits.txt</source>
       </version>
     </reapack>
+    <reapack name="EZX Synthwave" type="midinotenames">
+      <version name="0.1" author="Mark Heath" time="2027-01-01T00:00:00+01:00">
+        <changelog />
+        <source file="EZX Synthwave.txt">https://raw.githubusercontent.com/markheath/jsfx/main/note-names/EZX%20Synthwave.txt</source>
+      </version>
+    </reapack>
     <reapack name="EZX Twisted Kit" type="midinotenames">
       <version name="0.2" author="Mark Heath" time="2023-10-05T00:00:00+01:00">
         <changelog />
