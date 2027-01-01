@@ -1,7 +1,8 @@
 -- @description Auto-riser (Mark Heath)
--- @version 0.01
+-- @version 0.02
 -- @author Mark Heath
--- @changelog initial version (beta)
+-- @changelog
+--   Show the correct error message, and stop if the preset cannot be loaded
 -- @about Turns the selected item into a reversed reverb riser. Requires ValhallaSupermassive with a preset named "Synth Cloud".
 
 reaProject = 0
@@ -9,16 +10,16 @@ effectName = "ValhallaSupermassive"
 presetName = "Synth Cloud"
 
 function messageBox(message)
-  reaper.ShowMessageBox("Must select exactly one item", "Auto-riser", 0)
+  reaper.ShowMessageBox(message, "Auto-riser", 0)
 end
 
 function addFxToTake(take, fxName, preset)
   fx = reaper.TakeFX_AddByName(take, effectName, 1)
   setFx = reaper.TakeFX_SetPreset(take, fx, presetName)
   if not setFx then
-    messageBox("Couldn't load preset " + presetName)
+    messageBox("Couldn't load preset \"" .. presetName .. "\" in " .. effectName)
   end
-
+  return setFx
 end
 
 
@@ -50,7 +51,9 @@ end
 
 
 -- 4. Add a very wet reverb to the current take (only if already doesn't exist)
-addFxToTake(take, effectName, presetName)
+if not addFxToTake(take, effectName, presetName) then
+  return
+end
 
 -- Apply the FX first (40209 again)
 reaper.Main_OnCommandEx(40209, 0, reaProject)
@@ -60,7 +63,9 @@ reaper.Main_OnCommandEx(40270, 0, reaProject)
 take = reaper.GetActiveTake(mediaItem)
 
 -- now add the FX onto the reversed take
-addFxToTake(take, effectName, presetName)
+if not addFxToTake(take, effectName, presetName) then
+  return
+end
 
   
   
